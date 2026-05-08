@@ -1,0 +1,23 @@
+# Core
+numpy
+requests
+
+# Audio
+sounddevice
+webrtcvad
+
+# Wake Word
+vosk
+
+# Speech to Text
+faster-whisper
+
+# Test to Speech
+piper-tts
+
+# Pytorch
+torch
+torchaudio
+
+# Audio utils
+scipy
